@@ -99,3 +99,8 @@ Developer
 Shubhi Baliyan
 
 B.Tech — Computer Science and Engineering (Artificial Intelligence and Machine Learning)
+## Screenshots
+
+![App Screenshot 1](screenshots/Screenshot%202026-12-08%20005815.png)
+![App Screenshot 2](screenshots/Screenshot%202026-12-08%20010108.png)
+![App Screenshot 3](screenshots/Screenshot%202026-12-08%20010609.png)
