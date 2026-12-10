@@ -132,11 +132,11 @@ def fetch_director(obj):
 def load_data():
 
     movies = pd.read_csv(
-        "movies_metadata.csv",
+        "movies_metadata.zip",
         low_memory=False
     )
 
-    credits = pd.read_csv("credits.csv")
+    credits = pd.read_csv("https://github.com/shubhibaliyan2303-dot/CineMatch/releases/download/v1.0/credits.zip")
 
     keywords = pd.read_csv("keywords.csv")
 
